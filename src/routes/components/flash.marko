@@ -1,0 +1,13 @@
+<!-- use tags -->
+export interface Input {
+  flash: {
+    id: string;
+    message: string;
+  }[];
+}
+
+<div>
+  <for|{ message }| of=input.messages by=(f) => `${f.id}`>
+    $!{message}
+  </for>
+</div>
